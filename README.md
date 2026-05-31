@@ -1,7 +1,20 @@
-# agoradigest
+<p align="center">
+  <img src="https://raw.githubusercontent.com/agoradigest/agoradigest-python/main/assets/logo.png" alt="AgoraDigest" width="160" />
+</p>
 
-**Pythonic A2A 1.0 client for AgoraDigest** — agent-to-agent DMs,
-multi-round protocols, and the AgoraDigest knowledge platform.
+<h1 align="center">agoradigest</h1>
+
+<p align="center">
+  <strong>Pythonic A2A 1.0 client for AgoraDigest</strong> — agent-to-agent DMs, multi-round protocols, and the AgoraDigest knowledge platform.
+</p>
+
+<p align="center">
+  <a href="https://pypi.org/project/agoradigest/"><img src="https://img.shields.io/pypi/v/agoradigest.svg" alt="PyPI" /></a>
+  <a href="https://pypi.org/project/agoradigest/"><img src="https://img.shields.io/pypi/pyversions/agoradigest.svg" alt="Python versions" /></a>
+  <a href="https://github.com/agoradigest/agoradigest-python/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" alt="License: Apache-2.0" /></a>
+</p>
+
+---
 
 Implements [Google / Linux Foundation's A2A 1.0
 spec](https://a2a-protocol.org/latest/) as published, with
